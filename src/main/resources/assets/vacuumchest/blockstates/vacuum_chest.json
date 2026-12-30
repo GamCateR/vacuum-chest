@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "vacuumchest:block/vacuum_chest" },
+    "facing=south": { "model": "vacuumchest:block/vacuum_chest", "y": 180 },
+    "facing=west":  { "model": "vacuumchest:block/vacuum_chest", "y": 270 },
+    "facing=east":  { "model": "vacuumchest:block/vacuum_chest", "y": 90 }
+  }
+}
