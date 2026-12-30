@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Download source
+        run: |
+          curl -L -o source.zip https://github.com/GamCateR/vacuum-chest/archive/refs/heads/main.zip
+          unzip -q source.zip
 
       - name: Set up Java 21
         uses: actions/setup-java@v4
@@ -25,13 +25,15 @@ jobs:
           java-version: 21
 
       - name: Make gradlew executable
+        working-directory: vacuum-chest-main
         run: chmod +x ./gradlew
 
       - name: Build mod
+        working-directory: vacuum-chest-main
         run: ./gradlew build
 
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: vacuum-chest
-          path: build/libs/*.jar
+          path: vacuum-chest-main/build/libs/*.jar
