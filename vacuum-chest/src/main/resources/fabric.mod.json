@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "vacuumchest",
+	"version": "${version}",
+	"name": "Vacuum Chest",
+	"description": "A chest that sucks in nearby blocks into its inventory. Perfect for miners and dungeon clearers.",
+	"authors": [
+		"GamCateR"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/vacuumchest/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.vacuumchest.VacuumChestMod"
+		],
+		"client": [
+			"com.vacuumchest.client.VacuumChestClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

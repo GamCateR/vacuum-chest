@@ -1,0 +1,12 @@
+{
+  "block.vacuumchest.vacuum_chest": "Vacuum Chest",
+  "container.vacuumchest.vacuum_chest": "Vacuum Chest",
+  "item.vacuumchest.vacuum_chest": "Vacuum Chest",
+  "key.vacuumchest.toggle": "Open block exclusion catalog",
+  "category.vacuumchest": "Vacuum Chest",
+  "screen.vacuumchest.filter_title": "Excluded blocks",
+  "screen.vacuumchest.search": "Search",
+  "screen.vacuumchest.search_hint": "Name or minecraft:dirt",
+  "screen.vacuumchest.selected": "Excluded: %s / %s",
+  "key.vacuumchest.remote_stop": "Stop nearest Vacuum Chest"
+}
